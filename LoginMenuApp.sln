@@ -3,35 +3,23 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.33516.290
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoginMenuApp", "LoginMenuApp.csproj", "{7B8EE279-FF51-41D9-9099-8ED9EB52940F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginMenuApp", "LoginMenuApp.csproj", "{2BCB02EF-2885-4EE4-8EC4-96ADCF6FC46E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
-		Debug|x64 = Debug|x64
-		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
-		Release|x64 = Release|x64
-		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|x64.ActiveCfg = Debug|x64
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|x64.Build.0 = Debug|x64
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|x86.ActiveCfg = Debug|x86
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Debug|x86.Build.0 = Debug|x86
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|Any CPU.Build.0 = Release|Any CPU
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|x64.ActiveCfg = Release|x64
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|x64.Build.0 = Release|x64
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|x86.ActiveCfg = Release|x86
-		{7B8EE279-FF51-41D9-9099-8ED9EB52940F}.Release|x86.Build.0 = Release|x86
+		{2BCB02EF-2885-4EE4-8EC4-96ADCF6FC46E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BCB02EF-2885-4EE4-8EC4-96ADCF6FC46E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BCB02EF-2885-4EE4-8EC4-96ADCF6FC46E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BCB02EF-2885-4EE4-8EC4-96ADCF6FC46E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {64AFDF38-921D-47A5-8288-34B6A96C0FA0}
+		SolutionGuid = {03B0EE28-BF75-427C-8327-9E739269FFC5}
 	EndGlobalSection
 EndGlobal

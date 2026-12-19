@@ -1,0 +1,17 @@
+C:\Users\faby\LoginMenuApp\bin\Debug\LoginMenuApp.exe.config
+C:\Users\faby\LoginMenuApp\bin\Debug\LoginMenuApp.exe
+C:\Users\faby\LoginMenuApp\bin\Debug\LoginMenuApp.pdb
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.csproj.AssemblyReference.cache
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.ChangePasswordForm.resources
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.LoginForm.resources
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.MainForm.resources
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.Properties.Resources.resources
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.csproj.GenerateResource.cache
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.csproj.CoreCompileInputs.cache
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.exe
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.pdb
+C:\Users\faby\LoginMenuApp\bin\Debug\LoginMenuApp.exe.manifest
+C:\Users\faby\LoginMenuApp\bin\Debug\LoginMenuApp.application
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.exe.manifest
+C:\Users\faby\LoginMenuApp\obj\Debug\LoginMenuApp.application
